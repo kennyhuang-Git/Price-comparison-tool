@@ -1,0 +1,1 @@
+Simply enter an dictionary of items and associated price for store 1 and another dictionary for store 2. The code will then compare the prices then return you an dictionary of the item with the cheaper price (with the best value!)
